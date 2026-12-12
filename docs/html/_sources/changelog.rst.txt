@@ -27,6 +27,28 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+news 0.3.11 (2026-12-12)
+========================
+
+New features
+------------
+
+-  (`#665 <https://github.com/kevinbowen777/news/665>`_): Upgrade Django to 6.1.4
+
+-  (`#665 <https://github.com/kevinbowen777/news/665>`_): Add support for Python 3.15
+
+
+Security updated
+----------------
+
+-  (`#662 <https://github.com/kevinbowen777/news/662>`_): Rewrite GitHub actions with zizmor remediation
+
+
+Contributor-facing changes
+--------------------------
+
+-  (`#661 <https://github.com/kevinbowen777/news/661>`_): Upgrade BitBucket remote repo URL
+
 news 0.3.10 (2026-11-13)
 ========================
 
